@@ -77,6 +77,8 @@ li {
 
 .email-label {
   margin-bottom: .5em;
+  display: flex;
+  justify-content: space-between;
 }
 
 label {
@@ -87,6 +89,8 @@ label {
 
 span {
   color: var(--red);
+  font-size: .75em;
+  font-weight: 700;
 }
 
 input {
