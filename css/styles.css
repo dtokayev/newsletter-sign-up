@@ -95,3 +95,29 @@ img {
   grid-row: 1;
   width: 100%;
 }
+
+@media only screen and (min-width: 800px) {
+  main {
+    padding: 0 2em;
+  }
+
+  .grid-container {
+    max-width: 930px;
+    min-height: 100vh;
+    align-items: center;
+  }
+
+  .card {
+    border-radius: 24px;
+    padding: 1.5em;
+  }
+
+  #form-card {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .content,
+  #form-card > img {
+    grid-row: unset;
+  }
+}

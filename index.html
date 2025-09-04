@@ -42,7 +42,11 @@
             <button type="submit">Subscribe to monthly newsletter</button>
           </form>
         </div>
-        <img src="./assets/images/illustration-sign-up-mobile.svg" alt="">
+        <picture>
+          <source media="(min-width: 800px)" srcset="./assets/images/illustration-sign-up-desktop.svg" />
+          <source media="(min-width: 600px)" srcset="./assets/images/illustration-sign-up-tablet.svg" />
+          <img src="./assets/images/illustration-sign-up-mobile.svg" alt="">
+        </picture>
       </div>
       <div id="success-card" class="card">
         <h1>Thanks for subscribing!</h1>
