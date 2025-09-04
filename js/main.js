@@ -1,0 +1,12 @@
+const submitButton = document.querySelector('button');
+const emailInput   = document.querySelector('input');
+const emailError   = document.querySelector('span');
+const emailRegex   = /^[a-z0-9._%+-]+@[a-z0-9.-]+\.[a-z]{2,}$/;
+
+submitButton.addEventListener('click', e => {
+  e.preventDefault();
+
+  if (emailInput.value === '' || !String(emailInput.value).toLowerCase().match(emailRegex)) {
+    emailError.textContent = 'Valid email required';
+  }
+});
