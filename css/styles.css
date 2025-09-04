@@ -111,6 +111,10 @@ button {
   font-size: .88em;
 }
 
+button:hover {
+  background-color: var(--blue-700);
+}
+
 img {
   grid-row: 1;
   width: 100%;
