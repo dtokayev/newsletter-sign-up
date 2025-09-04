@@ -46,7 +46,7 @@ h1 {
   color: var(--blue-800);
   margin: 0 0 0 0;
   font-weight: 700;
-  font-size: clamp(2.5em, 7vw, 3.5em);
+  font-size: clamp(2.5em, 5vw, 3.5em);
 }
 
 p {
@@ -116,13 +116,12 @@ img {
   width: 100%;
 }
 
-@media only screen and (min-width: 800px) {
+@media only screen and (min-width: 500px) {
   main {
     padding: 0 2em;
   }
 
   .grid-container {
-    max-width: 930px;
     min-height: 100vh;
     align-items: center;
   }
@@ -130,6 +129,19 @@ img {
   .card {
     border-radius: 36px;
     padding: 1.5em;
+  }
+
+  .content {
+    padding: 2em 0 0 0;
+  }
+}
+
+@media only screen and (min-width: 750px) {
+  .grid-container {
+    max-width: 930px;
+  }
+
+  .card {
     gap: 1.5em;
   }
 
@@ -143,11 +155,15 @@ img {
   }
 
   .content {
-    padding: 0 2.5em;
+    padding: 2em 2.5em;
     justify-content: center;
   }
 
   p {
     margin-bottom: .7em;
+  }
+
+  picture {
+    display: flex;
   }
 }
