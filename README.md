@@ -19,10 +19,11 @@ the form
 
 ### Screenshots
 
-![](./screenshots/screenshot-desktop.png)
-![](./screenshots/screenshot-desktop-success.png)
-![](./screenshots/screenshot-mobile.png)
-![](./screenshots/screenshot-mobile-success.png)
+[<img src="./screenshots/screenshot-desktop.png" width="400">](./screenshots/screenshot-desktop.png)
+[<img src="./screenshots/screenshot-desktop-success.png" width="400">](./screenshots/screenshot-desktop-success.png)
+<br/><br/>
+[<img src="./screenshots/screenshot-mobile.png" width="260">](./screenshots/screenshot-mobile.png)
+[<img src="./screenshots/screenshot-mobile-success.png" width="260">](./screenshots/screenshot-mobile-success.png)
 
 ### Built with
 
