@@ -6,6 +6,7 @@
   --blue-700: hsl(235, 18%, 26%);
   --grey: hsl(0, 0%,58%);
   --white: hsl(0, 0%, 100%);
+  --orange: #ff6740;
 }
 
 body {
@@ -133,7 +134,8 @@ button {
 }
 
 button:hover {
-  background-color: var(--blue-700);
+  background-color: var(--orange);
+  box-shadow: 0 1em 1.5em rgba(255, 105, 64, .4);
 }
 
 img {
