@@ -28,11 +28,25 @@ main {
   display: grid;
 }
 
-#form-card {
+#success-card {
+  padding: 1.5em;
+  min-height: calc(100vh - 3em);
+  align-content: start;
+  grid-template-rows: repeat(3, auto) 1fr;
 }
 
-#success-card {
+.inactive {
   display: none;
+}
+
+#success-card > img {
+  width: 4.1em;
+  margin-bottom: 2.3em;
+  margin-top: 6em;
+}
+
+#success-card > button {
+  align-self: end;
 }
 
 .content {
@@ -47,11 +61,13 @@ h1 {
   margin: 0 0 0 0;
   font-weight: 700;
   font-size: clamp(2.5em, 5vw, 3.5em);
+  line-height: 1em;
+  margin-bottom: 0.15em;
 }
 
 p {
   line-height: 1.5em;
-  margin-bottom: .7em;
+  margin-bottom: 1.5em;
 }
 
 ul {
@@ -60,6 +76,7 @@ ul {
   flex-direction: column;
   padding: 0;
   margin-bottom: 2.5em;
+  margin-top: 0;
 }
 
 li {
@@ -131,12 +148,25 @@ img {
 
   .grid-container {
     min-height: 100vh;
-    align-items: center;
+    place-items: center;
+  }
+
+  #form-card {
+    padding: 1.5em;
+  }
+
+  #success-card {
+    padding: 3.3em 3.9em 3.9em 3.9em;
+    max-width: calc(500px - 7.8em);
+    min-height: calc(520px - 7.2em);
+  }
+
+  #success-card > img {
+    margin-top: 0;
   }
 
   .card {
     border-radius: 36px;
-    padding: 1.5em;
   }
 
   .content {
@@ -149,12 +179,9 @@ img {
     max-width: 930px;
   }
 
-  .card {
-    gap: 1.5em;
-  }
-
   #form-card {
     grid-template-columns: 1fr .87fr;
+    gap: 1.5em;
   }
 
   .content,
@@ -165,10 +192,6 @@ img {
   .content {
     padding: 2em 2.5em;
     justify-content: center;
-  }
-
-  p {
-    margin-bottom: .7em;
   }
 
   picture {
